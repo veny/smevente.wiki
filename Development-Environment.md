@@ -28,11 +28,11 @@ git clone https://github.com/veny/smevente.git
 * import project: File / Import... / General / Existing Projects
 
 
-## Workspace Configuration
-* DO NOT follow those steps, they are already included in 
+### Project Configuration
 
-activate configuration:
-Project Properties... / Checkstyle / Local Check Configuration : $WORKSPACE/smevente-gwt/checkstyle.xml
-Project Properties... / Checkstyle / Main / Checkstyle active for this project
-BuildNumber Ant script
-Project Properties... / Builders / New... / Ant Builder / Build File : $WORKSPACE/smevente-gwt/build.xml
+#### Checkstyle
+* Project Properties... / Checkstyle / Local Check Configuration / New / Project Relative Configuration : /smevente/checkstyle.xml
+* Project Properties... / Checkstyle / Main / Checkstyle active for this project
+
+#### BuildNumber Ant script
+* Project Properties... / Builders / New... / Ant Builder / Build File : $WORKSPACE/smevente/build.xml
