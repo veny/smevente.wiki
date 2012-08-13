@@ -13,6 +13,16 @@
 #### Checkstyle 5.5.0 +
 * http://eclipse-cs.sf.net/update/
 
+#### AnyEdit 2.4.0 +
+* http://andrei.gmxhome.de/eclipse/
+
+
+## Project
+
+`
+git clone https://github.com/veny/smevente.git
+`
+
 get Java part from Subversion
 > cd $WORKSPACE
 > svn co svn+ssh://<user>@vps/smevente/trunk/smevente-gwt/ smevente-gwt/
@@ -22,7 +32,5 @@ add Plugin: Checkstyle 5.5.0.201111092104
 activate configuration:
 Project Properties... / Checkstyle / Local Check Configuration : $WORKSPACE/smevente-gwt/checkstyle.xml
 Project Properties... / Checkstyle / Main / Checkstyle active for this project
-add Plugin: AnyEdit 2.4.0.201101292156
-add Plugin: Ruby Development Tools 2.0.0.v20100505
 BuildNumber Ant script
 Project Properties... / Builders / New... / Ant Builder / Build File : $WORKSPACE/smevente-gwt/build.xml
