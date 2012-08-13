@@ -1,1 +1,4 @@
-Welcome to the smevente wiki!
+# SmeventE
+
+## Environments
+* [[Development Environment]]
