@@ -19,9 +19,10 @@
 
 ## Project
 
-`cd $WORKSPACE`
-`git clone https://github.com/veny/smevente.git`
-
+```
+cd $WORKSPACE
+git clone https://github.com/veny/smevente.git
+```
 
 
 
