@@ -20,13 +20,11 @@
 ## Project
 
 `
-git clone https://github.com/veny/smevente.git
-`
-
-get Java part from Subversion
 > cd $WORKSPACE
-> svn co svn+ssh://<user>@vps/smevente/trunk/smevente-gwt/ smevente-gwt/
-start Eclipse and switch to workspace
+> git clone https://github.com/veny/smevente.git
+`
+* start Eclipse and switch to workspace
+
 import project: File / Import... / General / Existing Projects
 add Plugin: Checkstyle 5.5.0.201111092104
 activate configuration:
