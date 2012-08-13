@@ -24,13 +24,13 @@ cd $WORKSPACE
 git clone https://github.com/veny/smevente.git
 ```
 
-
-
-
 * start Eclipse and switch to workspace
+* import project: File / Import... / General / Existing Projects
 
-import project: File / Import... / General / Existing Projects
-add Plugin: Checkstyle 5.5.0.201111092104
+
+## Workspace Configuration
+* DO NOT follow those steps, they are already included in 
+
 activate configuration:
 Project Properties... / Checkstyle / Local Check Configuration : $WORKSPACE/smevente-gwt/checkstyle.xml
 Project Properties... / Checkstyle / Main / Checkstyle active for this project
