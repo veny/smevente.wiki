@@ -20,8 +20,8 @@
 ## Project
 
 `
-> cd $WORKSPACE
-> git clone https://github.com/veny/smevente.git
+cd $WORKSPACE
+git clone https://github.com/veny/smevente.git
 `
 * start Eclipse and switch to workspace
 
