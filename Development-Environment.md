@@ -1,5 +1,3 @@
-[[Home]]
-
 ## Java
 * Sun JDK 1.6 +
 
