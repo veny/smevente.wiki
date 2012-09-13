@@ -8,9 +8,9 @@
 * JDK 1.6+
 * Ant 1.7+
 
-## Procedure
+### Procedure
 
-`
+```
 > mkdir $ORIENTDB_HOME
 > cd $ORIENTDB_HOME
 > svn co https://orient.googlecode.com/svn/trunk
@@ -18,4 +18,4 @@
 > ant install
 > cd ../releases/orientdb-x.y.z-SNAPSHOT/bin/
 > chmod u+x *sh
-`
+```
