@@ -1,5 +1,3 @@
-[[Home]]
-
 * [Home Site](http://orientdb.org/)
 * [Wiki Documentation](http://code.google.com/p/orient/wiki/Main)
 * [JavaDoc](http://www.orientdb.org/releases/latest/javadoc/index.html)
