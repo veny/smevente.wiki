@@ -1,10 +1,8 @@
-## Java
-* Sun JDK 1.6 +
+## Prerequisites
+* JDK 1.6 +
+* Eclipse Indigo 3.7 for Java EE
 
-## Eclipse 
-* Indigo 3.7 for Java EE
-
-### Plugins
+### Eclipse Plugins
 
 #### GWT 2.4.0 +
 * http://dl.google.com/eclipse/plugin/3.7
