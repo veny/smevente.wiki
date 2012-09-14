@@ -41,4 +41,5 @@ git clone https://github.com/veny/smevente.git
 * Project Properties... / Checkstyle / Main / Checkstyle active for this project
 
 #### BuildNumber Ant script
+* **only for project's owner** (veny)
 * Project Properties... / Builders / New... / Ant Builder / Build File : $WORKSPACE/smevente/build.xml
