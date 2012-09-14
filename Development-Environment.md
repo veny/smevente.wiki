@@ -32,7 +32,7 @@ git clone https://github.com/veny/smevente.git
 
 #### Classpath Variable ORIENTDB_HOME
 * in Project Properties for smevente
- * Java Build Path / Libraries / Add Variable / Configure Variables / New
+ * Java Build Path / Libraries / Add Variable... / Configure Variables... / New...
   * Name: ORIENTDB_HOME
   * Path: $ORIENTDB_FROM_SVN/releases/orientdb-x.y.z-SNAPSHOT
 
