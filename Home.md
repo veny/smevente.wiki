@@ -11,7 +11,7 @@
 * [[OrientDB]]
 
 ## Basic Data Set
-* [[BDS / SQL Inserts]]
+* [[BDS \ SQL Inserts]]
 
 ## Tip & Tricks
 * [[SHA1 in Ruby]]
