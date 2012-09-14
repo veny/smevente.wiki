@@ -30,6 +30,12 @@ git clone https://github.com/veny/smevente.git
 
 ### Project Configuration
 
+#### Classpath Variable ORIENTDB_HOME
+* in Project Properties for smevente
+ * Java Build Path / Libraries / Add Variable / Configure Variables / New
+  * Name: ORIENTDB_HOME
+  * Path: $ORIENTDB_FROM_SVN/releases/orientdb-x.y.z-SNAPSHOT
+
 #### Checkstyle
 * Project Properties... / Checkstyle / Local Check Configuration / New / Project Relative Configuration : /smevente/checkstyle.xml
 * Project Properties... / Checkstyle / Main / Checkstyle active for this project
