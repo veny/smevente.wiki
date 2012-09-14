@@ -9,3 +9,6 @@
 
 ## Technologies
 * [[OrientDB]]
+
+## Tip & Tricks
+* [[SHA1 in Ruby]]
