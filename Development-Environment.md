@@ -43,3 +43,10 @@ git clone https://github.com/veny/smevente.git
 #### BuildNumber Ant script
 * **only for project's owner** (veny)
 * Project Properties... / Builders / New... / Ant Builder / Build File : $WORKSPACE/smevente/build.xml
+
+#### Start GWT Development Mode
+* Run / Run Configurations... 
+* create new _Web Application_
+ * Project: smevente
+ * Main Class: com.google.gwt.dev.DevMode
+ 
