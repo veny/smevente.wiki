@@ -24,6 +24,8 @@ git clone https://github.com/veny/smevente.git
 
 * start Eclipse and switch to workspace
 * import project: File / Import... / General / Existing Projects
+ * _$WORKSPACE/smevente_ for main project
+ * _$WORKSPACE/smevente/test/unit_ for unit tests
 
 
 ### Project Configuration
