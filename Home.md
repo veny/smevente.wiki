@@ -15,3 +15,4 @@
 
 ## Tip & Tricks
 * [[SHA1 in Ruby]]
+* [[HTTP via Curl]]
