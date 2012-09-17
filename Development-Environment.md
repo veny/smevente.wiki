@@ -50,3 +50,11 @@ git clone https://github.com/veny/smevente.git
  * Project: smevente
  * Main Class: com.google.gwt.dev.DevMode
  
+
+## Database
+
+* create database from console
+```
+orientdb> create database remote:/smevente root root local
+```
+* apply 
