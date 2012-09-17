@@ -6,8 +6,8 @@ INSERT INTO Unit(name, description, type, deleted) VALUES('first', 'desc of firs
 INSERT INTO Unit(name, description, type, deleted) VALUES('second', 'desc of second', 'CUSTOMER', false)
 INSERT INTO Unit(name, description, type, deleted) VALUES('third', 'desc of third', 'PATIENT', false)
 
-INSERT INTO Membership(user, unit, role) VALUES(#8:0, #9:0, 'ADMIN')
-INSERT INTO Membership(user, unit, role) VALUES(#8:0, #9:1, 'MEMBER')
-INSERT INTO Membership(user, unit, role) VALUES(#8:1, #9:1, 'ADMIN')
-INSERT INTO Membership(user, unit, role) VALUES(#8:1, #9:2, 'MEMBER')
+INSERT INTO Membership(user, unit, role, significance) VALUES(#8:0, #9:0, 'ADMIN', 10)
+INSERT INTO Membership(user, unit, role, significance) VALUES(#8:0, #9:1, 'MEMBER', 20)
+INSERT INTO Membership(user, unit, role, significance) VALUES(#8:1, #9:1, 'ADMIN', 3)
+INSERT INTO Membership(user, unit, role, significance) VALUES(#8:1, #9:2, 'MEMBER', 7)
 ```
