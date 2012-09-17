@@ -57,4 +57,4 @@ git clone https://github.com/veny/smevente.git
 ```
 orientdb> create database remote:/smevente root root local
 ```
-* apply 
+* apply Basic Data Set: [[BDS \ SQL Inserts]]
