@@ -9,4 +9,5 @@ LOGED IN
 
 ```
 > curl -b /tmp/cookies.txt http://localhost:8888/rest/user/info/
+{"memberships":[{"id":"#10:1","version":2,"deleted":false, ...
 ```
