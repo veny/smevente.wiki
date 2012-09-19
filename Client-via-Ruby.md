@@ -12,12 +12,12 @@ irb> resp = site['/rest/login/'].post :j_username=>'veny', :j_password=>'123'
 ### User Info
 ```ruby
 irb> site['/rest/user/info/'].get :cookies => resp.cookies
-=> "{\"memberships\":[{\"id\":...
+=> "{"memberships":[{"id":...
 ```
 
 
 ### Unit Info
 ```ruby
 irb> site["/rest/unit/#{CGI::escape('#9:1')}/info/"].get :cookies => resp.cookies
-=> "{\"medicalHelpCategories\":...
+=> "{"medicalHelpCategories":...
 ```
