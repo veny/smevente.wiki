@@ -1,5 +1,5 @@
 ```sql
-INSERT INTO User(username, password, fullname, deleted) VALUES('veny', 'SHA:40bd001563085fc35165329ea1ff5c5ecbdbbeef', 'max mustermann', false)
+INSERT INTO User(username, password, fullname, deleted) VALUES('veny', 'SHA:40bd001563085fc35165329ea1ff5c5ecbdbbeef', 'bazz bar', false)
 INSERT INTO User(username, password, fullname, deleted) VALUES('max', 'SHA:40bd001563085fc35165329ea1ff5c5ecbdbbeef', 'max mustermann', false)
 
 INSERT INTO Unit(name, description, type, deleted) VALUES('first', 'desc of first', 'PATIENT', false)
