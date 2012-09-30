@@ -9,4 +9,7 @@ INSERT INTO Membership(user, unit, role, significance) VALUES(#8:0, #9:0, 'ADMIN
 INSERT INTO Membership(user, unit, role, significance) VALUES(#8:0, #9:1, 'MEMBER', 20)
 INSERT INTO Membership(user, unit, role, significance) VALUES(#8:1, #9:1, 'ADMIN', 40)
 INSERT INTO Membership(user, unit, role, significance) VALUES(#8:1, #9:0, 'MEMBER', 30)
+
+
+INSERT INTO Patient(unit, firstname, surname, birthNumber, phoneNumber, deleted) VALUES(#9:0, 'Jan', 'Novák', '7001012000', '606123123', false)
 ```
