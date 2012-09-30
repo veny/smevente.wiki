@@ -12,4 +12,6 @@ INSERT INTO Membership(user, unit, role, significance) VALUES(#8:1, #9:0, 'MEMBE
 
 
 INSERT INTO Patient(unit, firstname, surname, birthNumber, phoneNumber, deleted) VALUES(#9:0, 'Jan', 'Novák', '7001012000', '606123123', false)
+INSERT INTO Patient(unit, firstname, surname, birthNumber, phoneNumber, deleted) VALUES(#9:0, 'Petr', 'Žluťoučký', '7002023000', '606123123', false)
+INSERT INTO Patient(unit, firstname, surname, birthNumber, phoneNumber, deleted) VALUES(#9:1, 'Lída', 'Modrá', '7051011000', '606123123', false)
 ```
