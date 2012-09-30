@@ -10,8 +10,11 @@ INSERT INTO Membership(user, unit, role, significance) VALUES(#8:0, #9:1, 'MEMBE
 INSERT INTO Membership(user, unit, role, significance) VALUES(#8:1, #9:1, 'ADMIN', 40)
 INSERT INTO Membership(user, unit, role, significance) VALUES(#8:1, #9:0, 'MEMBER', 30)
 
-
 INSERT INTO Patient(unit, firstname, surname, birthNumber, phoneNumber, deleted) VALUES(#9:0, 'Jan', 'Novák', '7001012000', '606123123', false)
 INSERT INTO Patient(unit, firstname, surname, birthNumber, phoneNumber, deleted) VALUES(#9:0, 'Petr', 'Žluťoučký', '7002023000', '606123123', false)
 INSERT INTO Patient(unit, firstname, surname, birthNumber, phoneNumber, deleted) VALUES(#9:1, 'Lída', 'Modrá', '7051011000', '606123123', false)
+
+INSERT INTO Procedure(unit, name, messageText, type, color, time) VALUES(#9:0, 'Beleni', 'Prijdte na beleni', 'IN_CALENDAR', 'FF0000', 30)
+INSERT INTO Procedure(unit, name, messageText, type, color, time) VALUES(#9:0, 'Extrakce', 'Prijdte na trhani', 'IN_CALENDAR', '00FF00', 60)
+INSERT INTO Procedure(unit, name, messageText, type) VALUES(#9:0, 'Dovolena', 'Mame dovolenou', 'IMMEDIATE_MESSAGE')
 ```
