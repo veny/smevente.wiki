@@ -17,4 +17,6 @@ INSERT INTO Patient(unit, firstname, surname, asciiFullname, birthNumber, phoneN
 INSERT INTO Procedure(unit, name, messageText, type, color, time) VALUES(#9:0, 'Beleni', 'Prijdte na beleni', 'IN_CALENDAR', 'FF0000', 30)
 INSERT INTO Procedure(unit, name, messageText, type, color, time) VALUES(#9:0, 'Extrakce', 'Prijdte na trhani', 'IN_CALENDAR', '00FF00', 60)
 INSERT INTO Procedure(unit, name, messageText, type) VALUES(#9:0, 'Dovolena', 'Mame dovolenou', 'IMMEDIATE_MESSAGE')
+
+INSERT INTO Event(author, patient, procedure, text, startTime, length) VALUES(#8:0, #11:0, #12:0, 'Message text', '2012-10-10 10:10:00', 10)
 ```
