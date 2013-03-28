@@ -13,6 +13,15 @@
 ## Basic Data Set
 * [[BDS \ SQL Inserts]]
 
+## Deployment
+ * compile project with GWT compiler
+ * in Eclipse: 'GWT Compile project...' on Google toolbox
+```
+> cd $SMEVENTE_HOME
+> rake clobber
+> rake war
+```
+
 ## Tip & Tricks
 * [[SHA1 in Ruby]]
 * [[Client via Ruby]]
