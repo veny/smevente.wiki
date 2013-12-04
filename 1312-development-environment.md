@@ -17,29 +17,19 @@
 ```
 cd $WORKSPACE
 git clone https://github.com/veny/smevente.git
+gradle eclipse
 ```
 
 * start Eclipse and switch to workspace
 * import project: File / Import... / General / Existing Projects
- * _$WORKSPACE/smevente_ for main project
- * _$WORKSPACE/smevente/test/unit_ for unit tests
+ * select _$WORKSPACE/smevente_
 
 
 ### Project Configuration
 
-#### Classpath Variable ORIENTDB_HOME
-* in Project Properties for smevente
- * Java Build Path / Libraries / Add Variable... / Configure Variables... / New...
-  * Name: ORIENTDB_HOME
-  * Path: $ORIENTDB_FROM_SVN/releases/orientdb-x.y.z-SNAPSHOT
-
 #### Checkstyle
 * Project Properties... / Checkstyle / Local Check Configuration / New / Project Relative Configuration : /smevente/checkstyle.xml
 * Project Properties... / Checkstyle / Main / Checkstyle active for this project
-
-#### BuildNumber Ant script
-* **only for project's owner** (veny)
-* Project Properties... / Builders / New... / Ant Builder / Build File : $WORKSPACE/smevente/build.xml
 
 #### Start GWT Development Mode
 * Run / Run Configurations... 
@@ -49,7 +39,6 @@ git clone https://github.com/veny/smevente.git
  
 
 ## Database
-
 * create database from console
 ```
 orientdb> create database remote:/smevente root root local
