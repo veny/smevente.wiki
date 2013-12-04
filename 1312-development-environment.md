@@ -5,11 +5,11 @@
 * OrientDB v1.6.1
 
 ### Eclipse Plugins
-#### GWT 2.4.0 +
-* https://dl.google.com/eclipse/plugin/4.3
+#### GWT
+* https://dl.google.com/eclipse/plugin/4.3 (v2.5.1 at 4.12.2013)
 * select only Google Plugin for Eclipse (required) and Google Web Toolkit SDK, the other parts are not needed
 
-#### Checkstyle 5.5.0 +
+#### Checkstyle
 * http://eclipse-cs.sf.net/update/
 
 #### AnyEdit 2.4.0 +
