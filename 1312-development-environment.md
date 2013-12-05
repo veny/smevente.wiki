@@ -43,4 +43,8 @@ gradle eclipse
 ```
 orientdb> create database remote:/smevente root root local
 ```
-* apply Basic Data Set: [[BDS \ SQL Inserts]]
+* create DB schema
+ * start app in DevMode and
+```
+curl -X GET http://127.0.0.1:8888/rest/sac/schema/create/
+```
