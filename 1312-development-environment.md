@@ -36,6 +36,7 @@ gradle eclipse
 * create new _Web Application_
  * Project: smevente
  * Main Class: com.google.gwt.dev.DevMode
+ * VM arguments: -Xmx512m -Dlog4j.configuration=log4j-devel.properties
  
 
 ## Database
