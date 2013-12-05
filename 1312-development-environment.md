@@ -44,7 +44,7 @@ gradle eclipse
 orientdb> create database remote:/smevente root root local
 ```
 * create DB schema
- * start app in DevMode (be sure about 127.0.0.1, no `localhost`, it's hard-coded in `appctx-security.xml`)
+ * start app in DevMode (be sure about `127.0.0.1`, no `localhost`, it's hard-coded in `appctx-security.xml`)
 ```
 curl -X GET http://127.0.0.1:8888/rest/sac/schema/create/
 ```
