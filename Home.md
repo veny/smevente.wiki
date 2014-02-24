@@ -11,9 +11,6 @@
 ## Technologies
 * [[OrientDB]]
 
-## Basic Data Set
-* [[BDS \ SQL Inserts]]
-
 ## Deployment
  * compile project with GWT compiler
  * in Eclipse: 'GWT Compile project...' on Google toolbox
@@ -27,3 +24,10 @@
 * [[SHA1 in Ruby]]
 * [[Client via Ruby]]
 * [[HTTP via Curl]]
+
+## Obsolete
+
+### Basic Data Set
+* ~~[[BDS \ SQL Inserts]]~~
+
+
