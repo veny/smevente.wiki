@@ -4,15 +4,15 @@
 * [[1312 Development Environment]]
 * ~~[[1210 Development Environment]]~~
 
+## Deployment
+ * [[Gradle Deployment]]
+
 ## OOAD
 * [[Domain Model]]
 * [[Login Process]]
 
 ## Technologies
 * [[OrientDB]]
-
-## Deployment
- * [[Gradle Deployment]]
 
 ## Tip & Tricks
 * [[SHA1 in Ruby]]
