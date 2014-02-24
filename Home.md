@@ -12,13 +12,7 @@
 * [[OrientDB]]
 
 ## Deployment
- * compile project with GWT compiler
- * in Eclipse: 'GWT Compile project...' on Google toolbox
-```
-> cd $SMEVENTE_HOME
-> rake clobber
-> rake war
-```
+ * [[Gradle Deployment]]
 
 ## Tip & Tricks
 * [[SHA1 in Ruby]]
