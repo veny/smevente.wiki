@@ -5,11 +5,11 @@
 * OrientDB v1.7-rc2
 
 ## Eclipse Plugins
-* GWT: https://dl.google.com/eclipse/plugin/4.3 (v2.5.1)
+* GWT: https://dl.google.com/eclipse/plugin/4.3 (v2.6.0)
  * select only Google Plugin for Eclipse (required) and Google Web Toolkit SDK, the other parts are not needed
-* Checkstyle: http://eclipse-cs.sf.net/update/ (v5.6.1)
-* AnyEdit: http://andrei.gmxhome.de/eclipse/ (v2.4.4)
-* Gradle IDE: http://dist.springsource.com/release/TOOLS/gradle (v3.4.0)
+* Checkstyle: http://eclipse-cs.sf.net/update/ (v5.7.0)
+* AnyEdit: http://andrei.gmxhome.de/eclipse/ (v2.4.6)
+* Gradle IDE: http://dist.springsource.com/release/TOOLS/gradle (v3.5.1)
 
 
 ## Project
