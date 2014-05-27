@@ -17,6 +17,7 @@
 ```
 cd $WORKSPACE
 git clone https://github.com/veny/smevente.git
+cd smevente
 gradle eclipse
 ```
 
