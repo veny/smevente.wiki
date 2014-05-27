@@ -35,13 +35,15 @@ gradle eclipse
 * Project Properties... / Checkstyle / Main / Checkstyle active for this project
 
 #### Start the application
-* Super Dev Mode
- * Run / Run Configurations...
- * create new _Java Application_
-  * Project: smevente
-  * Main Class: com.google.gwt.dev.codeserver.CodeServer
-  * Program arguments: veny.smevente.Smevente
-  * VM arguments: -Xmx512m
+##### Super Dev Mode
+* Run / Run Configurations...
+* create new _Java Application_
+ * Project: smevente
+ * Main Class: com.google.gwt.dev.codeserver.CodeServer
+ * Program arguments: veny.smevente.Smevente
+ * VM arguments: -Xmx512m
+ * add project sources to the launch classpath: Classpath / click User Entries; Advanced... -> Add Folders... -> project source folder(s)
+
 * Run / Run Configurations...
 * create new _Web Application_
  * Project: smevente
