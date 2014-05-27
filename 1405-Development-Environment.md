@@ -34,8 +34,15 @@ gradle eclipse
 * Project Properties... / Checkstyle / Local Check Configuration / New / Project Relative Configuration : /smevente/config/checkstyle/checkstyle.xml
 * Project Properties... / Checkstyle / Main / Checkstyle active for this project
 
-#### Start GWT Development Mode
-* Run / Run Configurations... 
+#### Start the application
+* Super Dev Mode
+ * Run / Run Configurations...
+ * create new _Java Application_
+  * Project: smevente
+  * Main Class: com.google.gwt.dev.codeserver.CodeServer
+  * Program arguments: veny.smevente.Smevente
+  * VM arguments: -Xmx512m
+* Run / Run Configurations...
 * create new _Web Application_
  * Project: smevente
  * Main Class: com.google.gwt.dev.DevMode
