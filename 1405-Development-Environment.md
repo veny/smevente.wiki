@@ -45,7 +45,7 @@ gradle eclipse
  * add project sources to the launch classpath: Classpath (click User Entries) / Advanced... / Add Folders (add project source folders)
 
 ##### Regular Webserver
-- For example, the one you used normal DevMode with
+(for example, the one you used normal DevMode with)
 * Run / Run Configurations...
 * create new _Web Application_
  * Project: smevente
