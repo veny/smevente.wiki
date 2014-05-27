@@ -31,7 +31,7 @@ gradle eclipse
 ### Project Configuration
 
 #### Checkstyle
-* Project Properties... / Checkstyle / Local Check Configuration / New / Project Relative Configuration : /smevente/checkstyle.xml
+* Project Properties... / Checkstyle / Local Check Configuration / New / Project Relative Configuration : /smevente/config/checkstyle/checkstyle.xml
 * Project Properties... / Checkstyle / Main / Checkstyle active for this project
 
 #### Start GWT Development Mode
