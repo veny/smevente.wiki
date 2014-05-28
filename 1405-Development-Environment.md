@@ -35,6 +35,7 @@ gradle eclipse
 * Project Properties... / Checkstyle / Main / Checkstyle active for this project
 
 #### Start the application
+
 ##### Super Dev Mode
 * Run / Run Configurations...
 * create new _Java Application_
@@ -53,7 +54,8 @@ gradle eclipse
  * Main Class: com.google.gwt.dev.DevMode
  * VM arguments: -Xmx512m -Dlog4j.configuration=log4j-devel.properties
 * Run
-##### X
+
+##### Client side
 * point the browser to the SuperDevMode server, so http://localhost:9876 . Follow the instructions to and copy the two shortcuts to your addressbar
 * point the browser to the regular webserver, so http://localhost:8888/index.html (do not add ?gwt.codesvr=127.0.0.1:9997 to the URL; that is only for regular DevMode)
 * click on the shortcut link "DevMode On" that you copied into bookmarks, it should ask you to choose a module to compile, click the Compile button
