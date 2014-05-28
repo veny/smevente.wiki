@@ -35,6 +35,7 @@ gradle eclipse
 * Project Properties... / Checkstyle / Main / Checkstyle active for this project
 
 #### Start the application
+* see http://stackoverflow.com/questions/11356714/getting-started-with-the-superdevmode (thx Tom Carchrae)
 
 ##### Super Dev Mode
 * Run / Run Configurations...
