@@ -66,7 +66,7 @@ gradle eclipse
 ## Database
 * create database from console
 ```
-orientdb> create database remote:/smevente root root local
+orientdb> create database remote:/smevente root root plocal
 ```
 * create DB schema
  * start app in DevMode (be sure about `127.0.0.1`, no `localhost`, it's hard-coded in `appctx-security.xml`)
