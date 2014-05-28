@@ -67,6 +67,8 @@ gradle eclipse
 * create database from console
 ```
 orientdb> create database remote:/smevente root root plocal
+orientdb> connect remote:/smevente admin admin
+orientdb> alter database timezone utc
 ```
 * create DB schema
  * start app in DevMode (be sure about `127.0.0.1`, no `localhost`, it's hard-coded in `appctx-security.xml`)
