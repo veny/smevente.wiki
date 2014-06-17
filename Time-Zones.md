@@ -8,4 +8,5 @@
 
 #### REST Interface
  * all outgoing dates converted to Time Zone of logged-in user
- * all incoming dates in UTC
+ * all incoming dates in user's perspective, without time zone in ISO 8601 format
+
