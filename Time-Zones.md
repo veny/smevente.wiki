@@ -10,3 +10,8 @@
  * all outgoing dates converted to Time Zone of logged-in user
  * all incoming dates in user's perspective, without time zone in ISO 8601 format
 
+#### References
+ * http://www.fgienr.net/time-zone/
+ * http://garygregory.wordpress.com/2013/06/18/what-are-the-java-timezone-ids/
+ * https://wiki.archlinux.org/index.php/time#Time_zone
+
