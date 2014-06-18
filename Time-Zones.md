@@ -9,6 +9,9 @@
 #### REST Interface
  * all outgoing dates converted to Time Zone of logged-in user
  * all incoming dates in user's perspective, without time zone in ISO 8601 format
+ * date/time in JSON represented as ISO 8601
+  * outgoing conversion: _war/WEB-INF/dispatcher-servlet.xml#jsonView_
+  * ingoing conversion: _UserController#initBinder_
 
 #### References
  * http://www.fgienr.net/time-zone/
