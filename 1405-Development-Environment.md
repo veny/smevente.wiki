@@ -83,5 +83,5 @@ curl -X GET http://127.0.0.1:8888/rest/sac/data/sample/
 
 ## Distribute Events
 ```
-curl -X GET http://127.0.0.1:8888/rest/cron/send/
+curl -X GET http://127.0.0.1:8888/rest/sac/cron/send/
 ```
