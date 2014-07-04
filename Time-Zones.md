@@ -4,7 +4,7 @@
 
 ### Application
  * set to UTC
- * see _/src/main/java/veny/smevente/server/ApplicationContextHelper.java_
+ * see _/src/main/java/veny/smevente/misc/AppContext.java_
 
 #### REST Interface
  * all outgoing dates converted to Time Zone of logged-in user
