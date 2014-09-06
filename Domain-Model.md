@@ -5,6 +5,7 @@
 * name: String
 * email: String
 * options: Hash
-** {"sms":{"gateway":"sms.sluzba.cz","username":"veny","password":"XXX"}}
+ * {"sms":{"gateway":"sms.sluzba.cz","username":"veny","password":"XXX"}}
+
 ### Optional
 * type: Enum of [PATIENT, CUSTOMER], null == PATIENT
