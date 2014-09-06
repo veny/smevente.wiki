@@ -6,7 +6,8 @@
 * ~~[[1210 Development Environment]]~~
 
 ## Deployment
- * [[Gradle Deployment]]
+ * [[Gradle Build]]
+ * [[Server Side]]
 
 ## OOAD
 * [[Domain Model]]
