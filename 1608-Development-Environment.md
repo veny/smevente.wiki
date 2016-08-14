@@ -19,7 +19,7 @@ cd $WORKSPACE
 git clone https://github.com/veny/smevente.git
 cd smevente
 ```
-* adapt version of ODB & GWT in ''build.gradle''
+* adapt version of ODB & GWT in 'build.gradle'
 ```bash
 gradle eclipse
 ```
@@ -27,9 +27,6 @@ gradle eclipse
 * start Eclipse and switch to workspace
 * import project: File / Import... / General / Existing Projects
  * select _$WORKSPACE/smevente_
-* set Compiler Compliance Level to 1.7
- * Project Properties... / Java Compiler
-
 
 ### Project Configuration
 
