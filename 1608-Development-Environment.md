@@ -14,10 +14,12 @@
 
 ## Project
 
-```
+```bash
 cd $WORKSPACE
 git clone https://github.com/veny/smevente.git
 cd smevente
+* adapt version of ODB & GWT in ''build.gradle''
+```bash
 gradle eclipse
 ```
 
