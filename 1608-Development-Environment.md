@@ -1,11 +1,11 @@
 ## Prerequisites
 * JDK v1.8
-* Eclipse JEE Kepler SR2
-* Gradle v1.12
-* OrientDB v1.7-rc2
+* Eclipse Neon v4.6 for Java EE
+* Gradle v:latest
+* Docker v:latest
 
 ## Eclipse Plugins
-* GWT: https://dl.google.com/eclipse/plugin/4.3 (v2.6.0)
+* GWT: https://dl.google.com/eclipse/plugin/4.6 (v2.7.0)
  * select only Google Plugin for Eclipse (required) and Google Web Toolkit SDK, the other parts are not needed
 * Checkstyle: http://eclipse-cs.sf.net/update/ (v5.7.0)
 * AnyEdit: http://andrei.gmxhome.de/eclipse/ (v2.4.6)
