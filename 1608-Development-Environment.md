@@ -25,7 +25,7 @@ gradle eclipse
 ```
 
 * start Eclipse and switch to workspace
-* import project: File / Import... / General / Existing Projects
+* import project: File / Import... / General / Existing Projects into Workspace
  * select _$WORKSPACE/smevente_
 
 ### Project Configuration
@@ -35,24 +35,7 @@ gradle eclipse
 * Project Properties... / Checkstyle / Main / Checkstyle active for this project
 
 #### Start the application
-* see http://stackoverflow.com/questions/11356714/getting-started-with-the-superdevmode (thx Tom Carchrae)
-
-##### Super Dev Mode
-* Run / Run Configurations...
-* create new _Java Application_
- * Project: smevente
- * Main Class: com.google.gwt.dev.codeserver.CodeServer
- * Program arguments: veny.smevente.Smevente
- * VM arguments: -Xmx512m
- * add project sources to the launch classpath: Classpath (click User Entries) / Advanced... / Add Folders (add project source folders)
-* Run
-
-##### Regular Webserver
-(for example, the one you used normal DevMode with)
-* Run / Run Configurations...
-* create new _Web Application_
- * Project: smevente
- * Main Class: com.google.gwt.dev.DevMode
+* context menu on src/main/java/veny/smevente/Smevente.gwt.xml / Run as / Web application (GWT Super Dev Mode)
  * VM arguments: -Xmx512m -Dlog4j.configuration=log4j-devel.properties
 * Run
 
