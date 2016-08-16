@@ -40,10 +40,7 @@ gradle eclipse
 * Run
 
 ##### Client side
-* point the browser to the SuperDevMode server, so http://localhost:9876 . Follow the instructions to and copy the two shortcuts to your addressbar
-* point the browser to the regular webserver, so http://localhost:8888/index.html (do not add ?gwt.codesvr=127.0.0.1:9997 to the URL; that is only for regular DevMode)
-* click on the shortcut link "DevMode On" that you copied into bookmarks, it should ask you to choose a module to compile, click the Compile button
-* if you want sourcemaps (see your java source code in the Chrome script browser) you must turn it on in Chrome. In my version of Chrome (Ubuntu) there is a little gear on the bottom right of the Chrome console (Inspect Element, then look on the bottom right of the browser window). Click that and find "Enable Source Maps". Reload the page and it should now show you the Source codes.
+* point the browser to the http://localhost:8888/index.html
 
 
 ## Database
