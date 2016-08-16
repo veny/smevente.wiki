@@ -46,7 +46,7 @@ gradle eclipse
 ## Database
 * create database from console
 ```
-orientdb> create database remote:/smevente root root plocal
+orientdb> create database remote:/smevente root rootpwd plocal
 orientdb> connect remote:/smevente admin admin
 orientdb> alter database timezone utc
 ```
