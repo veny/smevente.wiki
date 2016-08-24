@@ -9,7 +9,7 @@
  * select only Google Plugin for Eclipse (required) and Google Web Toolkit SDK, the other parts are not needed
 * Checkstyle: http://eclipse-cs.sf.net/update/ (v6.19.1)
 * AnyEdit: http://andrei.gmxhome.de/eclipse/ (v2.6.1)
-* Gradle IDE: http://dist.springsource.com/release/TOOLS/gradle (v3.8.1)
+* ~~Gradle IDE: http://dist.springsource.com/release/TOOLS/gradle (v3.8.1)~~
 
 
 ## Project
