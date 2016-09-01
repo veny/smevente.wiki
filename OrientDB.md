@@ -5,4 +5,5 @@
 ### Import/Export
 ```
 > EXPORT DATABASE /tmp/smevente.export
+> IMPORT DATABASE /tmp/smevente.export.gz -preserveClusterIDs=TRUE
 ```
