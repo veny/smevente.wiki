@@ -36,7 +36,7 @@ gradle eclipse
 
 #### Start the application
 * context menu on src/main/java/veny/smevente/Smevente.gwt.xml / Run as / Web application (GWT Super Dev Mode)
- * VM arguments: -Xmx512m -Dlog4j.configuration=log4j-devel.properties
+ * VM arguments: -Xmx512m -Dlog4j.configuration=log4j-devel.properties -DENVIRONMENT=devel
 * Run
 
 ##### Client side
