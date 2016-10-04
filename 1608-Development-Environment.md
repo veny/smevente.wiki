@@ -36,7 +36,8 @@ gradle eclipse
 
 #### Start the application
 * context menu on src/main/java/veny/smevente/Smevente.gwt.xml / Run as / Web application (GWT Super Dev Mode)
- * VM arguments: -Xmx512m -Dlog4j.configuration=log4j-devel.properties -DENVIRONMENT=devel
+ * VM arguments: -Xmx512m -DRTE=devel -Djava.util.logging.config.file=../src/main/resources/logging-devel.properties
+  * and for Unit tests: -Djava.util.logging.config.file=src/main/resources/logging-devel.properties -Dorientdb.installCustomFormatter=false
 * Run
 
 ##### Client side
