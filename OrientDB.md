@@ -10,7 +10,7 @@
 
 ### Prepare for development
 ```
-> update customer set phoneNumber='123123123'
+> UPDATE Customer SET phoneNumber='123123123'
 ```
 
 ### Login as root into DB
