@@ -20,5 +20,5 @@
 
 ### change password of a user
 ```
-> 
+> UPDATE OUser SET password='pwd_as_plain_text' WHERE name='admin'
 ```
