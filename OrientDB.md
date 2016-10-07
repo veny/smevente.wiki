@@ -12,3 +12,13 @@
 ```
 > update customer set phoneNumber='123123123'
 ```
+
+### Login as root into DB
+```
+> CONNECT remote:localhost root rootpwd
+```
+
+### change password of a user
+```
+> 
+```
