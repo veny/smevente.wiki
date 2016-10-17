@@ -9,8 +9,9 @@
 ```
 
 ### Prepare for development
-```
+```sql
 > UPDATE Customer SET phoneNumber='123123123'
+> UPDATE Customer SET email='-=NO_MAIL=-' WHERE email IS NOT NULL AND email.length() > 0
 ```
 
 ### Login as root into DB
