@@ -10,7 +10,7 @@
 
 ### Prepare for development
 ```sql
-> UPDATE Customer SET phoneNumber='123123123'
+> UPDATE Customer SET phoneNumber='-=NO_SMS=-' WHERE phoneNumber IS NOT NULL AND phoneNumber.length() > 0
 > UPDATE Customer SET email='-=NO_MAIL=-' WHERE email IS NOT NULL AND email.length() > 0 AND email <> 'vaclav.sykora@gmail.com'
 ```
 
